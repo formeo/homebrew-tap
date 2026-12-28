@@ -15,6 +15,10 @@ The formula installs the statically linked binary from the signed fbrescue
 release. No Firebird client library, cgo, Go compiler or other runtime is
 required.
 
+On Linux, Homebrew may install its own toolchain along with a source Formula.
+The release archive remains the smallest download for users who do not
+otherwise use Homebrew.
+
 Supported platforms:
 
 - macOS on Intel and Apple Silicon;
